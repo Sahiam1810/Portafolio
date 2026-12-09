@@ -126,7 +126,7 @@ const translations = {
     "projects.title": "Mi trabajo en acción",
     "proj1.title":    "Sistema de Gestión Inmobiliaria",
     "proj1.desc":     "Base de datos relacional para gestionar el portafolio de propiedades, clientes, contratos y pagos de una inmobiliaria. Diseñada con seguridad por roles, automatización mediante triggers y eventos, y optimización mediante índices y particionamiento.",
-    "proj2.title":    "Sistema de gestión de una clínica veterinaria.",
+    "proj2.title":    "Sistema de gestión de una clínica veterinaria",
     "proj2.desc":     "Centraliza la gestión de personal, dueños, mascotas, agenda, atención clínica, catálogos, notificaciones y la integración con el chatbot.",
     "proj3.title":    "Sistema de Gestión de Cuentas Bancarias",
     "proj3.desc":     "Este proyecto implementa un sistema de gestión de cuentas bancarias en Python, con almacenamiento de datos en formato JSON. Permite crear cuentas, realizar depósitos, retiros, solicitar créditos, pagar cuotas y cancelar productos o cuentas completas.",
